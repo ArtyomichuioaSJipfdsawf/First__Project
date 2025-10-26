@@ -1,0 +1,38 @@
+.cards__wrapper {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 200px 0;
+  justify-content: center;
+}
+
+.super__card {
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  border: 0px;
+  border-radius: 32px;
+  width: 100%;
+  max-width: 375px;
+  gap: 20px;
+  padding: 54px 60px;
+  h1 {
+    font-size: clamp(1.5rem, 1.227rem + 1.36vw, 2.25rem)9;
+    color: #fff;
+    font-family: DM Sans;
+    width: 100%;
+    max-width: 300px;
+  }
+  p {
+    font-size: 24px;
+    color: #ffffff45;
+    font-family: DM Sans;
+    width: 100%;
+    max-width: 140px;
+  }
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+}

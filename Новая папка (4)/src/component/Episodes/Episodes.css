@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+.epizod__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.epizod__line {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 0;
+
+  h1 {
+    font-size: 64px;
+    color: #fff;
+    font-family: DM Sans;
+    letter-spacing: 2.88px;
+  }
+
+  button {
+    font-weight: 400;
+    line-height: 27px;
+    letter-spacing: 0%;
+    width: 180px;
+    height: 50px;
+    background-color: #118da8;
+    color: #fff;
+    font-size: 17px;
+    border-radius: 6px;
+    border: none;
+    padding: 12px 15px;
+    font-family: DM Sans;
+  }
+  @media (max-width: 450px) {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.epizod__box {
+  display: flex;
+  gap: 50px;
+  background-color: #000;
+  border-radius: 10px;
+  border: none;
+  img {
+    @media (max-width: 940px) {
+      display: none;
+    }
+  }
+}
+
+.epizod__texts {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+  padding: 30px;
+  span {
+    font-size: 17px;
+    color: #118da8;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  h1 {
+    font-size: clamp(1.875rem, 1.102rem + 3.86vw, 4rem);
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+    letter-spacing: 2.56px;
+  }
+
+  p {
+    font-size: 22px;
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  button {
+    width: 210px;
+    height: 50px;
+    background-color: #118da8;
+    border-radius: 6px;
+    font-size: 18px;
+    color: #fff;
+    border: none;
+  }
+}
+
+.ah {
+  background-color: #191919;
+  display: inline-block;
+  padding: 2.5px;
+  font-size: 18px;
+  padding: 0 15px;
+  border-radius: 10px;
+}

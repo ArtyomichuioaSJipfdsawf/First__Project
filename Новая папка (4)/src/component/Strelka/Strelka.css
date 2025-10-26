@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+.meet__wrapper {
+  display: flex;
+  padding: 250px 0;
+  align-items: center;
+  gap: 95px;
+  @media (max-width: 768px) {
+    flex-direction: column-reverse;
+    .meet__line{
+      rotate: 90deg;
+    }
+  }
+}
+
+.meet__box {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  span {
+    font-size: 18px;
+    color: #118da8;
+    font-family: "DM Sans", sans-serif;
+  }
+  h1 {
+    font-size: 65px;
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+    letter-spacing: 2.88px;
+  }
+  p {
+    font-size: 22px;
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  .meet__line {
+    width: 112px;
+  }
+  @media (max-width: 480px) {
+    flex-direction: column;
+  }
+}
+
+.meet__line {
+  width: 112px;
+}
+
+.meet__image {
+  width: 100%;
+  max-width: clamp(3.125rem, -10.511rem + 68.18vw, 40.625rem);
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
+}
